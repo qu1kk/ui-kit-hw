@@ -1,0 +1,99 @@
+/* --- ЗАДАЧА 1: КНОПКИ --- */
+.button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+/* Модификаторы цвета */
+.button--primary { background-color: var(--color-primary); color: var(--color-white); }
+.button--primary:hover { background-color: var(--color-primary-hover); }
+.button--secondary { background-color: var(--color-secondary); color: var(--color-white); }
+.button--secondary:hover { opacity: 0.8; }
+
+/* Состояния */
+.button:focus { outline: 2px solid var(--color-text); outline-offset: 2px; }
+.button:active { transform: scale(0.98); }
+.button:disabled, .button--disabled { background-color: #e0e0e0; color: #a0a0a0; cursor: not-allowed; }
+
+/* Размеры */
+.button--small { padding: 5px 10px; font-size: 12px; }
+.button--large { padding: 15px 30px; font-size: 20px; }
+
+
+/* --- ЗАДАЧА 2: ПОЛЯ ВВОДА --- */
+.input-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.input-group__icon { position: absolute; left: 10px; top: 10px; color: #888; }
+.input-group__field {
+  padding: 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  font-size: 16px;
+}
+.input-group--with-icon .input-group__field { padding-left: 35px; }
+
+/* Состояния */
+.input-group__field:focus { outline: none; border-color: var(--color-primary); box-shadow: 0 0 5px rgba(0,123,255,0.5); }
+.input-group__field--error { border-color: var(--color-error); }
+.input-group__error-text { color: var(--color-error); font-size: 12px; margin-top: 5px; display: none; }
+.input-group__field--error + .input-group__error-text { display: block; }
+
+
+/* --- ЗАДАЧА 3: КАРТОЧКИ --- */
+.card {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--color-white);
+  display: flex;
+  flex-direction: column;
+}
+
+.card__image { width: 100%; height: 150px; object-fit: cover; background-color: #ddd; }
+.card__content { padding: 15px; }
+.card__title { margin-bottom: 10px; font-size: 18px; }
+.card__text { font-size: 14px; color: var(--color-secondary); }
+
+/* Размеры */
+.card--small { max-width: 200px; }
+.card--medium { max-width: 300px; }
+.card--large { max-width: 400px; }
+
+
+/* --- ЗАДАЧА 4: НАВИГАЦИЯ --- */
+.navbar {
+  background-color: var(--color-text);
+  padding: 15px;
+}
+.navbar__list {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  gap: 20px;
+}
+.navbar__link { color: var(--color-white); text-decoration: none; }
+.navbar__link:hover { color: var(--color-primary); }
+
+/* Мобильная версия (гамбургер-меню - упрощенная CSS реализация) */
+.navbar__toggle { display: none; color: white; cursor: pointer; font-size: 24px; text-align: right; }
+
+@media (max-width: 768px) {
+  .navbar__toggle { display: block; }
+  .navbar__list {
+    display: none; /* Скрыто по умолчанию на мобилках */
+    flex-direction: column;
+    align-items: center;
+    padding-top: 15px;
+  }
+  /* Хак через hover для показа меню без JS */
+  .navbar:hover .navbar__list { display: flex; } 
+}

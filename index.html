@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Kit Documentation</title>
+    <!-- Подключаем CSS файлы -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+    <!-- ЗАДАЧА 4: Навигация -->
+    <nav class="navbar">
+        <div class="navbar__toggle">☰ Меню (Наведи мышь)</div>
+        <ul class="navbar__list">
+            <li><a href="#" class="navbar__link">Главная</a></li>
+            <li><a href="#" class="navbar__link">Компоненты</a></li>
+            <li><a href="#" class="navbar__link">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <!-- ЗАДАЧА 5: Контейнер -->
+    <div class="container">
+        <h1 style="margin: 20px 0;">Документация UI Kit (ДЗ 10)</h1>
+
+        <!-- ЗАДАЧА 1: Кнопки -->
+        <section>
+            <h2>Кнопки (Button)</h2>
+            <br>
+            <button class="button button--primary">Primary</button>
+            <button class="button button--secondary">Secondary</button>
+            <button class="button button--disabled" disabled>Disabled</button>
+            <br><br>
+            <button class="button button--primary button--small">Small</button>
+            <button class="button button--primary">Medium (Normal)</button>
+            <button class="button button--primary button--large">Large</button>
+        </section>
+
+        <!-- ЗАДАЧА 2: Поля ввода -->
+        <section>
+            <h2>Поля ввода (Input)</h2>
+            <div class="input-group">
+                <input type="text" class="input-group__field" placeholder="Обычное поле">
+            </div>
+            
+            <div class="input-group input-group--with-icon">
+                <span class="input-group__icon">🔍</span>
+                <input type="text" class="input-group__field" placeholder="Поиск (с иконкой)">
+            </div>
+
+            <div class="input-group">
+                <input type="text" class="input-group__field input-group__field--error" placeholder="Поле с ошибкой">
+                <span class="input-group__error-text">Пожалуйста, заполните это поле корректно.</span>
+            </div>
+        </section>
+
+        <!-- ЗАДАЧА 3 и 5: Карточки и Сетка -->
+        <section>
+            <h2>Карточки (Card) + Grid Сетка</h2>
+            <div class="grid-gallery">
+                
+                <!-- Карточка с картинкой (Средняя) -->
+                <div class="card card--medium">
+                    <img src="https://via.placeholder.com/300x150" alt="Плейсхолдер" class="card__image">
+                    <div class="card__content">
+                        <h3 class="card__title">Карточка с фото</h3>
+                        <p class="card__text">Описание карточки среднего размера.</p>
+                    </div>
+                </div>
+
+                <!-- Карточка без картинки (Маленькая) -->
+                <div class="card card--small">
+                    <div class="card__content">
+                        <h3 class="card__title">Без фото (Small)</h3>
+                        <p class="card__text">Просто текст.</p>
+                    </div>
+                </div>
+
+                 <!-- Карточка большая -->
+                 <div class="card card--large">
+                    <img src="https://via.placeholder.com/400x150" alt="Плейсхолдер" class="card__image">
+                    <div class="card__content">
+                        <h3 class="card__title">Большая карточка</h3>
+                        <p class="card__text">Описание для большой карточки.</p>
+                        <br>
+                        <button class="button button--primary button--small">Действие</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>

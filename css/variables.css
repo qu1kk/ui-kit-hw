@@ -1,0 +1,11 @@
+:root {
+  --color-primary: #007bff;
+  --color-primary-hover: #0056b3;
+  --color-secondary: #6c757d;
+  --color-error: #dc3545;
+  --color-text: #333;
+  --color-bg: #f4f4f4;
+  --color-white: #fff;
+  --color-border: #ccc;
+  --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
